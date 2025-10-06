@@ -1,0 +1,12 @@
+langchain
+langchain-community
+langchain-groq
+llama-parse
+streamlit
+langchain-huggingface
+chromadb
+transformers
+sentence-transformers
+python-dotenv
+pypdf
+unstructured[pdf]
